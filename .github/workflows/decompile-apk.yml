@@ -11,6 +11,14 @@ on:
         description: Optional folder name (leave blank to use the app name)
         required: false
         type: string
+      mode:
+        description: Decompile mode (D = Apktool, ORG = JADX)
+        required: true
+        default: 'D'
+        type: choice
+        options:
+          - D
+          - ORG
   workflow_call:
     inputs:
       apk_url:
@@ -20,9 +28,13 @@ on:
         required: false
         type: string
         default: ''
+      mode:
+        required: false
+        type: string
+        default: 'D'
     outputs:
       folder_name:
-        description: Name of the committed Apktool project folder
+        description: Name of the committed decompiled project folder
         value: ${{ jobs.decompile.outputs.folder_name }}
 
 permissions:
@@ -40,6 +52,20 @@ jobs:
     outputs:
       folder_name: ${{ steps.folder.outputs.name }}
     steps:
+      - name: Validate mode
+        id: mode
+        env:
+          RAW_MODE: ${{ inputs.mode }}
+        run: |
+          set -euo pipefail
+          mode="$(printf '%s' "${RAW_MODE:-D}" | tr '[:lower:]' '[:upper:]' | xargs)"
+          if [[ "$mode" != "D" && "$mode" != "ORG" ]]; then
+            echo "::error::Invalid mode '$RAW_MODE'. Use 'D' (Apktool) or 'ORG' (JADX)."
+            exit 1
+          fi
+          echo "value=$mode" >> "$GITHUB_OUTPUT"
+          echo "Selected mode: $mode"
+
       - name: Check out the selected branch
         uses: actions/checkout@v7
         with:
@@ -52,6 +78,7 @@ jobs:
           java-version: '21'
 
       - name: Download the latest stable Apktool
+        if: steps.mode.outputs.value == 'D'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -76,6 +103,36 @@ jobs:
             echo "::warning::The Apktool release did not provide a checksum."
           fi
           java -jar "$RUNNER_TEMP/apktool.jar" --version
+
+      - name: Download the latest stable JADX
+        if: steps.mode.outputs.value == 'ORG'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          asset="$(gh api repos/skylot/jadx/releases/latest \
+            --jq '[.assets[] | select(.name | test("^jadx-[0-9].*\\.zip$"))][0] // empty')"
+          if [[ -z "$asset" ]]; then
+            echo "::error::Could not find the JADX ZIP in the latest release."
+            exit 1
+          fi
+          url="$(jq -r '.browser_download_url' <<< "$asset")"
+          digest="$(jq -r '.digest // empty' <<< "$asset")"
+          curl --fail --location --retry 3 --silent --show-error \
+            "$url" --output "$RUNNER_TEMP/jadx.zip"
+          if [[ -n "$digest" ]]; then
+            if [[ ! "$digest" =~ ^sha256:[0-9a-f]{64}$ ]]; then
+              echo "::error::Unexpected JADX release checksum."
+              exit 1
+            fi
+            printf '%s  %s\n' "${digest#sha256:}" "$RUNNER_TEMP/jadx.zip" | sha256sum --check
+          else
+            echo "::warning::The JADX release did not provide a checksum."
+          fi
+          mkdir -p "$RUNNER_TEMP/jadx"
+          unzip -q "$RUNNER_TEMP/jadx.zip" -d "$RUNNER_TEMP/jadx"
+          chmod +x "$RUNNER_TEMP/jadx/bin/jadx"
+          "$RUNNER_TEMP/jadx/bin/jadx" --version
 
       - name: Download and validate the APK
         env:
@@ -123,16 +180,30 @@ jobs:
               raise SystemExit(f'Download is not a safe APK: {exc}')
           PY
 
-      - name: Decode all APK sources and resources
+      - name: Decode all APK sources and resources (Apktool)
+        if: steps.mode.outputs.value == 'D'
         run: |
           set -euo pipefail
           java -jar "$RUNNER_TEMP/apktool.jar" decode --all-src \
             --output "$RUNNER_TEMP/decoded-apk" "$RUNNER_TEMP/input.apk"
 
+      - name: Decompile APK sources and resources (JADX)
+        if: steps.mode.outputs.value == 'ORG'
+        run: |
+          set -euo pipefail
+          # JADX exits with code 1 on minor per-method decompilation warnings even when
+          # the rest of the APK succeeds, so verify the output directory instead.
+          "$RUNNER_TEMP/jadx/bin/jadx" -d "$RUNNER_TEMP/decoded-apk" "$RUNNER_TEMP/input.apk" || true
+          if [[ ! -d "$RUNNER_TEMP/decoded-apk" || -z "$(ls -A "$RUNNER_TEMP/decoded-apk")" ]]; then
+            echo "::error::JADX failed to produce any decompiled output."
+            exit 1
+          fi
+
       - name: Choose the app folder
         id: folder
         env:
           REQUESTED_FOLDER: ${{ inputs.folder_name }}
+          MODE: ${{ steps.mode.outputs.value }}
         run: |
           set -euo pipefail
           # aapt can resolve labels that use Android resources. The manifest and
@@ -155,6 +226,7 @@ jobs:
 
           temp = Path(os.environ['RUNNER_TEMP'])
           decoded = temp / 'decoded-apk'
+          mode = os.environ['MODE']
           forbidden = set('/\\:*?"<>|')
           reserved = {'CON', 'PRN', 'AUX', 'NUL'} | {
               f'{prefix}{number}' for prefix in ('COM', 'LPT') for number in range(1, 10)
@@ -173,13 +245,16 @@ jobs:
               if match and match.group(1).strip():
                   return match.group(1)
               try:
-                  manifest = ET.parse(decoded / 'AndroidManifest.xml').getroot()
+                  manifest_path = (decoded / 'resources' / 'AndroidManifest.xml'
+                                   if mode == 'ORG' else decoded / 'AndroidManifest.xml')
+                  manifest = ET.parse(manifest_path).getroot()
                   application = manifest.find('application')
                   label = (application.get('{http://schemas.android.com/apk/res/android}label', '')
                            if application is not None else '')
                   reference = re.fullmatch(r'@(?:[^:]+:)?string/(.+)', label)
                   if reference:
-                      strings = decoded / 'res' / 'values' / 'strings.xml'
+                      strings = (decoded / 'resources' / 'res' / 'values' / 'strings.xml'
+                                 if mode == 'ORG' else decoded / 'res' / 'values' / 'strings.xml')
                       if strings.exists():
                           for item in ET.parse(strings).getroot():
                               if (item.get('name') == reference.group(1)
@@ -208,9 +283,12 @@ jobs:
                   name = 'app'
 
           target = Path(os.environ['GITHUB_WORKSPACE']) / name
-          if target.is_symlink() or (target.exists() and
-                  (not target.is_dir() or not (target / 'apktool.yml').is_file())):
-              raise SystemExit(f'Refusing to overwrite {name!r}: it is not an Apktool project folder.')
+          is_existing_decompile = (
+              (target / 'apktool.yml').is_file()
+              or (target / 'resources' / 'AndroidManifest.xml').is_file()
+          )
+          if target.is_symlink() or (target.exists() and (not target.is_dir() or not is_existing_decompile)):
+              raise SystemExit(f'Refusing to overwrite {name!r}: it is not a decompiled APK folder.')
           with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as output:
               output.write(f'name={name}\n')
           print(f'App folder: {name}')
@@ -219,6 +297,7 @@ jobs:
       - name: Commit the decompiled files
         env:
           APP_FOLDER: ${{ steps.folder.outputs.name }}
+          MODE: ${{ steps.mode.outputs.value }}
         run: |
           set -euo pipefail
           if [[ "$GITHUB_REF_TYPE" != branch ]]; then
@@ -245,10 +324,14 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           # Include even files matched by a .gitignore inside the APK.
           git add --all --force -- ":(literal)$APP_FOLDER"
+          tool_name="Apktool"
+          if [[ "$MODE" == "ORG" ]]; then
+            tool_name="JADX"
+          fi
           if git diff --cached --quiet; then
             echo 'The decompiled files are already up to date.'
           else
-            git commit -m "Decompile $APP_FOLDER with Apktool"
+            git commit -m "Decompile $APP_FOLDER with $tool_name"
             git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
           fi
-          printf 'Decompiled folder: `%s`\n' "$APP_FOLDER" >> "$GITHUB_STEP_SUMMARY"
+          printf 'Decompiled folder: `%s` (Mode: `%s` / %s)\n' "$APP_FOLDER" "$MODE" "$tool_name" >> "$GITHUB_STEP_SUMMARY"
