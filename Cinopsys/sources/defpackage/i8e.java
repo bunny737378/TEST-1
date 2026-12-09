@@ -1,0 +1,53 @@
+package defpackage;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract class i8e {
+    public static final k8e a = new k8e("ContentDescription", true, new gnd(19));
+    public static final k8e b = new k8e("StateDescription", 0);
+    public static final k8e c = new k8e("ProgressBarRangeInfo", 0);
+    public static final k8e d = new k8e("PaneTitle", true, new g8e(0));
+    public static final k8e e = new k8e("SelectableGroup", 0);
+    public static final k8e f = new k8e("CollectionInfo", 0);
+    public static final k8e g = new k8e("CollectionItemInfo", 0);
+    public static final k8e h = new k8e("Heading", 0);
+    public static final k8e i = new k8e("TextEntryKey", 0);
+    public static final k8e j = new k8e("Disabled", 0);
+    public static final k8e k = new k8e("LiveRegion", 0);
+    public static final k8e l = new k8e("Focused", 0);
+    public static final k8e m = new k8e("IsContainer", 0);
+    public static final k8e n = new k8e("IsTraversalGroup");
+    public static final k8e o = new k8e("IsSensitiveData");
+    public static final k8e p = new k8e("InvisibleToUser", new gnd(26));
+    public static final k8e q = new k8e("HideFromAccessibility", new gnd(26));
+    public static final k8e r = new k8e("ContentType", new g8e(1));
+    public static final k8e s = new k8e("ContentDataType", new g8e(2));
+    public static final k8e t = new k8e("FillableData", new gnd(20));
+    public static final k8e u = new k8e("TraversalIndex", new gnd(21));
+    public static final k8e v = new k8e("HintText", 0);
+    public static final k8e w = new k8e("HorizontalScrollAxisRange", 0);
+    public static final k8e x = new k8e("VerticalScrollAxisRange", 0);
+    public static final k8e y = new k8e("IsPopup", true, new gnd(22));
+    public static final k8e z = new k8e("IsDialog", true, new gnd(23));
+    public static final k8e A = new k8e("Role", true, new gnd(24));
+    public static final k8e B = new k8e("TestTag", false, new gnd(25));
+    public static final k8e C = new k8e("LinkTestMarker", false, new gnd(26));
+    public static final k8e D = new k8e("Text", true, new gnd(27));
+    public static final k8e E = new k8e("TextSubstitution");
+    public static final k8e F = new k8e("IsShowingTextSubstitution");
+    public static final k8e G = new k8e("InputText", 0);
+    public static final k8e H = new k8e("EditableText", 0);
+    public static final k8e I = new k8e("TextSelectionRange", 0);
+    public static final k8e J = new k8e("TextCompositionRange", 0);
+    public static final k8e K = new k8e("ImeAction", 0);
+    public static final k8e L = new k8e("Selected", 0);
+    public static final k8e M = new k8e("ToggleableState", 0);
+    public static final k8e N = new k8e("InputTextSuggestionState", 0);
+    public static final k8e O = new k8e("Password", 0);
+    public static final k8e P = new k8e("IsPasswordObfuscated", 0);
+    public static final k8e Q = new k8e("Error", 0);
+    public static final k8e R = new k8e("IndexForKey");
+    public static final k8e S = new k8e("IsEditable");
+    public static final k8e T = new k8e("MaxTextLength");
+    public static final k8e U = new k8e("BackgroundColor", new gnd(28));
+    public static final k8e V = new k8e("Shape", false, new gnd(29));
+}

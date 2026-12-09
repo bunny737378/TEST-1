@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="achievement_count_badges">
+        <item quantity="one">%s badge</item>
+        <item quantity="other">%s badges</item>
+    </plurals>
+    <plurals name="achievement_count_levels">
+        <item quantity="one">%s level</item>
+        <item quantity="other">%s levels</item>
+    </plurals>
+    <plurals name="achievement_fact_archive_reel">
+        <item quantity="one">Movies from %1$s decade</item>
+        <item quantity="other">Movies from %1$s decades</item>
+    </plurals>
+    <plurals name="achievement_fact_atlas">
+        <item quantity="one">Titles from %1$s country</item>
+        <item quantity="other">Titles from %1$s countries</item>
+    </plurals>
+    <plurals name="achievement_fact_day_one">
+        <item quantity="one">%1$s episode watched on day one: %2$s</item>
+        <item quantity="other">%1$s episodes watched on day one: %2$s</item>
+    </plurals>
+    <plurals name="achievement_fact_directors_cut">
+        <item quantity="one">%1$s director with three films</item>
+        <item quantity="other">%1$s directors, three films each</item>
+    </plurals>
+    <plurals name="achievement_fact_double_feature">
+        <item quantity="one">%1$s double-feature day</item>
+        <item quantity="other">%1$s double-feature days</item>
+    </plurals>
+    <plurals name="achievement_fact_familiar_face">
+        <item quantity="one">%1$s actor with five films</item>
+        <item quantity="other">%1$s actors, five films each</item>
+    </plurals>
+    <plurals name="achievement_fact_final_credits">
+        <item quantity="one">%1$s finished show: %2$s</item>
+        <item quantity="other">%1$s finished shows: %2$s</item>
+    </plurals>
+    <plurals name="achievement_fact_full_palette">
+        <item quantity="one">%1$s genre with ten films</item>
+        <item quantity="other">%1$s genres, ten films each</item>
+    </plurals>
+    <plurals name="achievement_fact_long_haul">
+        <item quantity="one">%1$s episode, every one watched: %2$s</item>
+        <item quantity="other">%1$s episodes, every one watched: %2$s</item>
+    </plurals>
+    <plurals name="achievement_fact_month_by_month">
+        <item quantity="one">%1$s month with something watched</item>
+        <item quantity="other">%1$s months with something watched</item>
+    </plurals>
+    <plurals name="achievement_fact_pilot_episode">
+        <item quantity="one">%1$s pilot: %2$s</item>
+        <item quantity="other">%1$s pilots: %2$s</item>
+    </plurals>
+    <plurals name="achievement_fact_remote_control">
+        <item quantity="one">%1$s episode: %2$s</item>
+        <item quantity="other">%1$s episodes: %2$s</item>
+    </plurals>
+    <plurals name="achievement_fact_running_time">
+        <item quantity="one">%1$s day of watching</item>
+        <item quantity="other">%1$s days of watching</item>
+    </plurals>
+    <plurals name="achievement_fact_scorecard">
+        <item quantity="one">%1$s rating: %2$s</item>
+        <item quantity="other">%1$s ratings: %2$s</item>
+    </plurals>
+    <plurals name="achievement_fact_season_finale">
+        <item quantity="one">%1$s season: %2$s</item>
+        <item quantity="other">%1$s seasons: %2$s</item>
+    </plurals>
+    <plurals name="achievement_fact_ticket_stubs">
+        <item quantity="one">%1$s movie: %2$s</item>
+        <item quantity="other">%1$s movies: %2$s</item>
+    </plurals>
+    <plurals name="achievement_level_line">
+        <item quantity="one">%1$s · level %2$d of %3$d</item>
+        <item quantity="other">%1$s · level %2$d of %3$d</item>
+    </plurals>
+    <plurals name="achievement_level_of">
+        <item quantity="one">level %1$d of %2$d</item>
+        <item quantity="other">level %1$d of %2$d</item>
+    </plurals>
+    <plurals name="achievement_map_countries">
+        <item quantity="one">%1$s country</item>
+        <item quantity="other">%1$s countries</item>
+    </plurals>
+    <plurals name="achievement_map_titles">
+        <item quantity="one">%1$s title</item>
+        <item quantity="other">%1$s titles</item>
+    </plurals>
+    <plurals name="achievement_to_go">
+        <item quantity="one">%1$s to go</item>
+        <item quantity="other">%1$s to go</item>
+    </plurals>
+    <plurals name="achievement_unlock_more">
+        <item quantity="one">+%1$s more</item>
+        <item quantity="other">+%1$s more</item>
+    </plurals>
+    <plurals name="badges_hidden_plural">
+        <item quantity="one">%d badge hidden</item>
+        <item quantity="other">%d badges hidden</item>
+    </plurals>
+    <plurals name="comment_watch_progress">
+        <item quantity="one">Watched %1$d of %2$d episode</item>
+        <item quantity="other">Watched %1$d of %2$d episodes</item>
+    </plurals>
+    <plurals name="delete_plays_button">
+        <item quantity="one">Delete %d play</item>
+        <item quantity="other">Delete %d plays</item>
+    </plurals>
+    <plurals name="delete_plays_title">
+        <item quantity="one">Delete %d play?</item>
+        <item quantity="other">Delete %d plays?</item>
+    </plurals>
+    <plurals name="discover_filters_active_plural">
+        <item quantity="one">%d filter active</item>
+        <item quantity="other">%d filters active</item>
+    </plurals>
+    <plurals name="episodes_count_short">
+        <item quantity="one">%d ep</item>
+        <item quantity="other">%d eps</item>
+    </plurals>
+    <plurals name="feed_more_episodes">
+        <item quantity="one">+%d more episode</item>
+        <item quantity="other">+%d more episodes</item>
+    </plurals>
+    <plurals name="in_days_plural">
+        <item quantity="one">In %d day</item>
+        <item quantity="other">In %d days</item>
+    </plurals>
+    <plurals name="items_plural">
+        <item quantity="one">%1$s item</item>
+        <item quantity="other">%1$s items</item>
+    </plurals>
+    <plurals name="list_new_items">
+        <item quantity="one">%d new</item>
+        <item quantity="other">%d new</item>
+    </plurals>
+    <plurals name="mark_previous_pill_all_previous">
+        <item quantity="one">All previous · %d</item>
+        <item quantity="other">All previous · %d</item>
+    </plurals>
+    <plurals name="mark_previous_pill_this_season">
+        <item quantity="one">This season · %d</item>
+        <item quantity="other">This season · %d</item>
+    </plurals>
+    <plurals name="mark_remaining_episodes_note">
+        <item quantity="one">Marks the remaining aired episode as watched</item>
+        <item quantity="other">Marks the %d remaining aired episodes as watched</item>
+    </plurals>
+    <plurals name="memories_months_ago">
+        <item quantity="one">%d month ago</item>
+        <item quantity="other">%d months ago</item>
+    </plurals>
+    <plurals name="memories_years_ago">
+        <item quantity="one">%d year ago</item>
+        <item quantity="other">%d years ago</item>
+    </plurals>
+    <plurals name="needs_attention_pick_count">
+        <item quantity="one">Pick %d episode</item>
+        <item quantity="other">Pick %d episodes</item>
+    </plurals>
+    <plurals name="needs_attention_place_more">
+        <item quantity="one">Place %d more</item>
+        <item quantity="other">Place %d more</item>
+    </plurals>
+    <plurals name="needs_attention_scope_episodes">
+        <item quantity="one">%d episode</item>
+        <item quantity="other">%d episodes</item>
+    </plurals>
+    <plurals name="needs_attention_titles">
+        <item quantity="one">%d title</item>
+        <item quantity="other">%d titles</item>
+    </plurals>
+    <plurals name="needs_attention_use_count">
+        <item quantity="one">Use %d episode</item>
+        <item quantity="other">Use %d episodes</item>
+    </plurals>
+    <plurals name="networks_filter_plural">
+        <item quantity="one">%d Network</item>
+        <item quantity="other">%d Networks</item>
+    </plurals>
+    <plurals name="notification_availability_and_more">
+        <item quantity="one">and %d more</item>
+        <item quantity="many">and %d more</item>
+        <item quantity="other">and %d more</item>
+    </plurals>
+    <plurals name="notification_episode_aired_days_ago">
+        <item quantity="one">Aired %d day ago</item>
+        <item quantity="other">Aired %d days ago</item>
+    </plurals>
+    <plurals name="notification_episode_aired_hours_ago">
+        <item quantity="one">Aired %d hour ago</item>
+        <item quantity="other">Aired %d hours ago</item>
+    </plurals>
+    <plurals name="notification_episode_airs_in_days">
+        <item quantity="one">Airing in %d day</item>
+        <item quantity="other">Airing in %d days</item>
+    </plurals>
+    <plurals name="notification_episode_airs_in_hours">
+        <item quantity="one">Airing in %d hour</item>
+        <item quantity="other">Airing in %d hours</item>
+    </plurals>
+    <plurals name="notification_episode_airs_in_minutes">
+        <item quantity="one">Airing in %d minute</item>
+        <item quantity="other">Airing in %d minutes</item>
+    </plurals>
+    <plurals name="notification_movie_released_days_ago">
+        <item quantity="one">Released %d day ago</item>
+        <item quantity="other">Released %d days ago</item>
+    </plurals>
+    <plurals name="notification_movie_released_hours_ago">
+        <item quantity="one">Released %d hour ago</item>
+        <item quantity="other">Released %d hours ago</item>
+    </plurals>
+    <plurals name="notification_movie_releases_in_days">
+        <item quantity="one">Releases in %d day</item>
+        <item quantity="other">Releases in %d days</item>
+    </plurals>
+    <plurals name="notification_movie_releases_in_hours">
+        <item quantity="one">Releases in %d hour</item>
+        <item quantity="other">Releases in %d hours</item>
+    </plurals>
+    <plurals name="notification_movie_releases_in_minutes">
+        <item quantity="one">Releases in %d minute</item>
+        <item quantity="other">Releases in %d minutes</item>
+    </plurals>
+    <plurals name="pending_items_plural">
+        <item quantity="one">%d item pending</item>
+        <item quantity="other">%d items pending</item>
+    </plurals>
+    <plurals name="profile_followers_inline">
+        <item quantity="one">%1$s follower</item>
+        <item quantity="other">%1$s followers</item>
+    </plurals>
+    <plurals name="profile_following_inline">
+        <item quantity="one">%1$s following</item>
+        <item quantity="other">%1$s following</item>
+    </plurals>
+    <plurals name="profile_friends_inline">
+        <item quantity="one">%1$s friend</item>
+        <item quantity="other">%1$s friends</item>
+    </plurals>
+    <plurals name="rate_limited_seconds_plural">
+        <item quantity="one">Waiting %d second…</item>
+        <item quantity="other">Waiting %d seconds…</item>
+    </plurals>
+    <plurals name="rating_filter_plural">
+        <item quantity="one">%d Rating</item>
+        <item quantity="other">%d Ratings</item>
+    </plurals>
+    <plurals name="rating_votes_count">
+        <item quantity="one">%1$s vote</item>
+        <item quantity="many">%1$s votes</item>
+        <item quantity="other">%1$s votes</item>
+    </plurals>
+    <plurals name="remove_show_history_title">
+        <item quantity="one">Remove %d watched episode?</item>
+        <item quantity="other">Remove %d watched episodes?</item>
+    </plurals>
+    <plurals name="reply_count">
+        <item quantity="one">%1$s reply</item>
+        <item quantity="other">%1$s replies</item>
+    </plurals>
+    <plurals name="settings_people_followed">
+        <item quantity="one">%d person</item>
+        <item quantity="many">%d people</item>
+        <item quantity="other">%d people</item>
+    </plurals>
+    <plurals name="settings_services_selected">
+        <item quantity="one">%d selected</item>
+        <item quantity="many">%d selected</item>
+        <item quantity="other">%d selected</item>
+    </plurals>
+    <plurals name="share_card_about_days">
+        <item quantity="one">≈ %1$s day</item>
+        <item quantity="other">≈ %1$s days</item>
+    </plurals>
+    <plurals name="share_card_days_unit">
+        <item quantity="one">day</item>
+        <item quantity="other">days</item>
+    </plurals>
+    <plurals name="share_card_episodes">
+        <item quantity="one">Episode</item>
+        <item quantity="other">Episodes</item>
+    </plurals>
+    <plurals name="share_card_episodes_count">
+        <item quantity="one">%1$s episode</item>
+        <item quantity="other">%1$s episodes</item>
+    </plurals>
+    <plurals name="share_card_heatmap_streak">
+        <item quantity="one">Longest streak %1$s day</item>
+        <item quantity="other">Longest streak %1$s days</item>
+    </plurals>
+    <plurals name="share_card_heatmap_title">
+        <item quantity="one">%1$s across %2$s day</item>
+        <item quantity="other">%1$s across %2$s days</item>
+    </plurals>
+    <plurals name="share_card_hero_sentence">
+        <item quantity="one">That&apos;s %1$s day of watching</item>
+        <item quantity="other">That&apos;s %1$s days of watching</item>
+    </plurals>
+    <plurals name="share_card_lately_note">
+        <item quantity="one">%1$s title · %2$s</item>
+        <item quantity="other">%1$s titles · %2$s</item>
+    </plurals>
+    <plurals name="share_card_movies">
+        <item quantity="one">Movie</item>
+        <item quantity="other">Movies</item>
+    </plurals>
+    <plurals name="share_card_movies_count">
+        <item quantity="one">%1$s movie</item>
+        <item quantity="other">%1$s movies</item>
+    </plurals>
+    <plurals name="share_card_receipt_more">
+        <item quantity="one">+ %1$s more title</item>
+        <item quantity="other">+ %1$s more titles</item>
+    </plurals>
+    <plurals name="share_card_top_genres">
+        <item quantity="one">Top genre</item>
+        <item quantity="other">Top genres</item>
+    </plurals>
+    <plurals name="share_card_week_note">
+        <item quantity="one">watching, over %1$s day</item>
+        <item quantity="other">watching, over %1$s days</item>
+    </plurals>
+    <plurals name="share_card_what_season">
+        <item quantity="one">S%1$s · %2$s episode</item>
+        <item quantity="other">S%1$s · %2$s episodes</item>
+    </plurals>
+    <plurals name="show_progress_skipped_count">
+        <item quantity="one">Skipped %d episode?</item>
+        <item quantity="other">Skipped %d episodes?</item>
+    </plurals>
+    <plurals name="stats_duration_days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="stats_duration_hours">
+        <item quantity="one">%d hour</item>
+        <item quantity="other">%d hours</item>
+    </plurals>
+    <plurals name="stats_duration_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <plurals name="stats_duration_months">
+        <item quantity="one">%d month</item>
+        <item quantity="other">%d months</item>
+    </plurals>
+    <plurals name="stats_duration_months_short">
+        <item quantity="one">%dmo</item>
+        <item quantity="other">%dmo</item>
+    </plurals>
+    <plurals name="stats_duration_years">
+        <item quantity="one">%d year</item>
+        <item quantity="other">%d years</item>
+    </plurals>
+    <plurals name="stats_episodes_plural">
+        <item quantity="one">%1$s episode</item>
+        <item quantity="other">%1$s episodes</item>
+    </plurals>
+    <plurals name="stats_movies_plural">
+        <item quantity="one">%1$s movie</item>
+        <item quantity="other">%1$s movies</item>
+    </plurals>
+    <plurals name="stats_plays_plural">
+        <item quantity="one">%s play</item>
+        <item quantity="other">%s plays</item>
+    </plurals>
+    <plurals name="stats_rewatch_share">
+        <item quantity="one">%1$s of %2$s play</item>
+        <item quantity="other">%1$s of %2$s plays</item>
+    </plurals>
+    <plurals name="stats_rewatched_items">
+        <item quantity="one">%s replayed</item>
+        <item quantity="other">%s replayed</item>
+    </plurals>
+    <plurals name="stats_shows_plural">
+        <item quantity="one">%1$s show</item>
+        <item quantity="other">%1$s shows</item>
+    </plurals>
+    <plurals name="stats_titles_plural">
+        <item quantity="one">%s title</item>
+        <item quantity="other">%s titles</item>
+    </plurals>
+    <plurals name="streak_episode_count">
+        <item quantity="one">%,d episode</item>
+        <item quantity="other">%,d episodes</item>
+    </plurals>
+    <plurals name="streak_movie_count">
+        <item quantity="one">%,d movie</item>
+        <item quantity="other">%,d movies</item>
+    </plurals>
+    <plurals name="timestamp_chip_plays">
+        <item quantity="one">%d play</item>
+        <item quantity="other">%d plays</item>
+    </plurals>
+</resources>

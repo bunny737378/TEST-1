@@ -1,0 +1,6 @@
+package defpackage;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface j4g {
+    StackTraceElement[] i(StackTraceElement[] stackTraceElementArr);
+}

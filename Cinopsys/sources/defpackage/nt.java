@@ -1,0 +1,23 @@
+package defpackage;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class nt extends la3 {
+    public b3a v;
+    public ip1 w;
+    public /* synthetic */ Object x;
+    public final /* synthetic */ pt y;
+    public int z;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public nt(pt ptVar, la3 la3Var) {
+        super(la3Var);
+        this.y = ptVar;
+    }
+
+    @Override // defpackage.bd1
+    public final Object x(Object obj) {
+        this.x = obj;
+        this.z |= Integer.MIN_VALUE;
+        return this.y.h(this);
+    }
+}

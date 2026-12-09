@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="bg_episode_box_system">@drawable/bg_episode_box_dark</drawable>
+    <drawable name="bg_widget_system">@drawable/bg_widget_dark</drawable>
+    <drawable name="bg_widget_system_25">@drawable/bg_widget_dark_25</drawable>
+    <drawable name="bg_widget_system_50">@drawable/bg_widget_dark_50</drawable>
+    <drawable name="bg_widget_system_75">@drawable/bg_widget_dark_75</drawable>
+    <drawable name="bg_widget_system_clear">@drawable/bg_widget_dark_clear</drawable>
+</resources>

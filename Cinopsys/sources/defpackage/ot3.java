@@ -1,0 +1,6 @@
+package defpackage;
+
+/* JADX INFO: loaded from: classes3.dex */
+public interface ot3 {
+    void a(String str);
+}

@@ -1,0 +1,43 @@
+package defpackage;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class fnh {
+    public static final enh Companion = new enh();
+    public final String a;
+    public final Integer b;
+
+    public /* synthetic */ fnh(int i, String str, Integer num) {
+        if ((i & 1) == 0) {
+            this.a = null;
+        } else {
+            this.a = str;
+        }
+        if ((i & 2) == 0) {
+            this.b = null;
+        } else {
+            this.b = num;
+        }
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof fnh)) {
+            return false;
+        }
+        fnh fnhVar = (fnh) obj;
+        return e77.i(this.a, fnhVar.a) && e77.i(this.b, fnhVar.b);
+    }
+
+    public final int hashCode() {
+        String str = this.a;
+        int iHashCode = (str == null ? 0 : str.hashCode()) * 31;
+        Integer num = this.b;
+        return iHashCode + (num != null ? num.hashCode() : 0);
+    }
+
+    public final String toString() {
+        return "TmdbShowExternalIds(imdbId=" + this.a + ", tvdbId=" + this.b + ")";
+    }
+}

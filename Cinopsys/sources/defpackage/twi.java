@@ -1,0 +1,165 @@
+package defpackage;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: loaded from: classes.dex */
+public final class twi {
+    private static final /* synthetic */ vs4 $ENTRIES;
+    private static final /* synthetic */ twi[] $VALUES;
+    private static final zj7 $cachedSerializer$delegate;
+    public static final twi ANNUAL;
+    public static final twi ANNUALLY;
+    public static final twi ANNUAL_SHORT;
+    public static final swi Companion;
+    public static final twi DAILY;
+    public static final twi DAY;
+    public static final twi DAY_SHORT;
+    public static final twi FREE_PRICE;
+    public static final twi LIFETIME;
+    public static final twi MONTH;
+    public static final twi MONTHLY;
+    public static final twi MONTH_SHORT;
+    public static final twi NUM_DAYS_SHORT;
+    public static final twi NUM_DAY_FEW;
+    public static final twi NUM_DAY_MANY;
+    public static final twi NUM_DAY_ONE;
+    public static final twi NUM_DAY_OTHER;
+    public static final twi NUM_DAY_TWO;
+    public static final twi NUM_DAY_ZERO;
+    public static final twi NUM_MONTHS_SHORT;
+    public static final twi NUM_MONTH_FEW;
+    public static final twi NUM_MONTH_MANY;
+    public static final twi NUM_MONTH_ONE;
+    public static final twi NUM_MONTH_OTHER;
+    public static final twi NUM_MONTH_TWO;
+    public static final twi NUM_MONTH_ZERO;
+    public static final twi NUM_WEEKS_SHORT;
+    public static final twi NUM_WEEK_FEW;
+    public static final twi NUM_WEEK_MANY;
+    public static final twi NUM_WEEK_ONE;
+    public static final twi NUM_WEEK_OTHER;
+    public static final twi NUM_WEEK_TWO;
+    public static final twi NUM_WEEK_ZERO;
+    public static final twi NUM_YEARS_SHORT;
+    public static final twi NUM_YEAR_FEW;
+    public static final twi NUM_YEAR_MANY;
+    public static final twi NUM_YEAR_ONE;
+    public static final twi NUM_YEAR_OTHER;
+    public static final twi NUM_YEAR_TWO;
+    public static final twi NUM_YEAR_ZERO;
+    public static final twi PERCENT;
+    public static final twi WEEK;
+    public static final twi WEEKLY;
+    public static final twi WEEK_SHORT;
+    public static final twi YEAR;
+    public static final twi YEARLY;
+    public static final twi YEAR_SHORT;
+
+    static {
+        twi twiVar = new twi("DAY", 0);
+        DAY = twiVar;
+        twi twiVar2 = new twi("DAILY", 1);
+        DAILY = twiVar2;
+        twi twiVar3 = new twi("DAY_SHORT", 2);
+        DAY_SHORT = twiVar3;
+        twi twiVar4 = new twi("WEEK", 3);
+        WEEK = twiVar4;
+        twi twiVar5 = new twi("WEEKLY", 4);
+        WEEKLY = twiVar5;
+        twi twiVar6 = new twi("WEEK_SHORT", 5);
+        WEEK_SHORT = twiVar6;
+        twi twiVar7 = new twi("MONTH", 6);
+        MONTH = twiVar7;
+        twi twiVar8 = new twi("MONTHLY", 7);
+        MONTHLY = twiVar8;
+        twi twiVar9 = new twi("MONTH_SHORT", 8);
+        MONTH_SHORT = twiVar9;
+        twi twiVar10 = new twi("YEAR", 9);
+        YEAR = twiVar10;
+        twi twiVar11 = new twi("YEARLY", 10);
+        YEARLY = twiVar11;
+        twi twiVar12 = new twi("YEAR_SHORT", 11);
+        YEAR_SHORT = twiVar12;
+        twi twiVar13 = new twi("ANNUAL", 12);
+        ANNUAL = twiVar13;
+        twi twiVar14 = new twi("ANNUALLY", 13);
+        ANNUALLY = twiVar14;
+        twi twiVar15 = new twi("ANNUAL_SHORT", 14);
+        ANNUAL_SHORT = twiVar15;
+        twi twiVar16 = new twi("LIFETIME", 15);
+        LIFETIME = twiVar16;
+        twi twiVar17 = new twi("FREE_PRICE", 16);
+        FREE_PRICE = twiVar17;
+        twi twiVar18 = new twi("PERCENT", 17);
+        PERCENT = twiVar18;
+        twi twiVar19 = new twi("NUM_DAY_ZERO", 18);
+        NUM_DAY_ZERO = twiVar19;
+        twi twiVar20 = new twi("NUM_DAY_ONE", 19);
+        NUM_DAY_ONE = twiVar20;
+        twi twiVar21 = new twi("NUM_DAY_TWO", 20);
+        NUM_DAY_TWO = twiVar21;
+        twi twiVar22 = new twi("NUM_DAY_FEW", 21);
+        NUM_DAY_FEW = twiVar22;
+        twi twiVar23 = new twi("NUM_DAY_MANY", 22);
+        NUM_DAY_MANY = twiVar23;
+        twi twiVar24 = new twi("NUM_DAY_OTHER", 23);
+        NUM_DAY_OTHER = twiVar24;
+        twi twiVar25 = new twi("NUM_WEEK_ZERO", 24);
+        NUM_WEEK_ZERO = twiVar25;
+        twi twiVar26 = new twi("NUM_WEEK_ONE", 25);
+        NUM_WEEK_ONE = twiVar26;
+        twi twiVar27 = new twi("NUM_WEEK_TWO", 26);
+        NUM_WEEK_TWO = twiVar27;
+        twi twiVar28 = new twi("NUM_WEEK_FEW", 27);
+        NUM_WEEK_FEW = twiVar28;
+        twi twiVar29 = new twi("NUM_WEEK_MANY", 28);
+        NUM_WEEK_MANY = twiVar29;
+        twi twiVar30 = new twi("NUM_WEEK_OTHER", 29);
+        NUM_WEEK_OTHER = twiVar30;
+        twi twiVar31 = new twi("NUM_MONTH_ZERO", 30);
+        NUM_MONTH_ZERO = twiVar31;
+        twi twiVar32 = new twi("NUM_MONTH_ONE", 31);
+        NUM_MONTH_ONE = twiVar32;
+        twi twiVar33 = new twi("NUM_MONTH_TWO", 32);
+        NUM_MONTH_TWO = twiVar33;
+        twi twiVar34 = new twi("NUM_MONTH_FEW", 33);
+        NUM_MONTH_FEW = twiVar34;
+        twi twiVar35 = new twi("NUM_MONTH_MANY", 34);
+        NUM_MONTH_MANY = twiVar35;
+        twi twiVar36 = new twi("NUM_MONTH_OTHER", 35);
+        NUM_MONTH_OTHER = twiVar36;
+        twi twiVar37 = new twi("NUM_YEAR_ZERO", 36);
+        NUM_YEAR_ZERO = twiVar37;
+        twi twiVar38 = new twi("NUM_YEAR_ONE", 37);
+        NUM_YEAR_ONE = twiVar38;
+        twi twiVar39 = new twi("NUM_YEAR_TWO", 38);
+        NUM_YEAR_TWO = twiVar39;
+        twi twiVar40 = new twi("NUM_YEAR_FEW", 39);
+        NUM_YEAR_FEW = twiVar40;
+        twi twiVar41 = new twi("NUM_YEAR_MANY", 40);
+        NUM_YEAR_MANY = twiVar41;
+        twi twiVar42 = new twi("NUM_YEAR_OTHER", 41);
+        NUM_YEAR_OTHER = twiVar42;
+        twi twiVar43 = new twi("NUM_DAYS_SHORT", 42);
+        NUM_DAYS_SHORT = twiVar43;
+        twi twiVar44 = new twi("NUM_WEEKS_SHORT", 43);
+        NUM_WEEKS_SHORT = twiVar44;
+        twi twiVar45 = new twi("NUM_MONTHS_SHORT", 44);
+        NUM_MONTHS_SHORT = twiVar45;
+        twi twiVar46 = new twi("NUM_YEARS_SHORT", 45);
+        NUM_YEARS_SHORT = twiVar46;
+        twi[] twiVarArr = {twiVar, twiVar2, twiVar3, twiVar4, twiVar5, twiVar6, twiVar7, twiVar8, twiVar9, twiVar10, twiVar11, twiVar12, twiVar13, twiVar14, twiVar15, twiVar16, twiVar17, twiVar18, twiVar19, twiVar20, twiVar21, twiVar22, twiVar23, twiVar24, twiVar25, twiVar26, twiVar27, twiVar28, twiVar29, twiVar30, twiVar31, twiVar32, twiVar33, twiVar34, twiVar35, twiVar36, twiVar37, twiVar38, twiVar39, twiVar40, twiVar41, twiVar42, twiVar43, twiVar44, twiVar45, twiVar46};
+        $VALUES = twiVarArr;
+        $ENTRIES = new ws4(twiVarArr);
+        Companion = new swi();
+        $cachedSerializer$delegate = e77.H(ip7.t, new wwh((byte) 25));
+    }
+
+    public static twi valueOf(String str) {
+        return (twi) Enum.valueOf(twi.class, str);
+    }
+
+    public static twi[] values() {
+        return (twi[]) $VALUES.clone();
+    }
+}

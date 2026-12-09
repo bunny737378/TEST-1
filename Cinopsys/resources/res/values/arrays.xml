@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="settings_keywords_accent">
+        <item>color</item>
+        <item>colour</item>
+        <item>accent</item>
+        <item>material you</item>
+    </array>
+    <array name="settings_keywords_account_limits">
+        <item>limits</item>
+        <item>quota</item>
+        <item>vip</item>
+        <item>account limits</item>
+    </array>
+    <array name="settings_keywords_analytics">
+        <item>analytics</item>
+        <item>telemetry</item>
+        <item>tracking</item>
+        <item>usage data</item>
+    </array>
+    <array name="settings_keywords_anime_title">
+        <item>anime</item>
+        <item>romaji</item>
+        <item>english</item>
+        <item>japanese</item>
+        <item>title language</item>
+    </array>
+    <array name="settings_keywords_app_icon">
+        <item>icon</item>
+        <item>launcher</item>
+        <item>logo</item>
+        <item>home screen</item>
+        <item>alternate</item>
+    </array>
+    <array name="settings_keywords_badges">
+        <item>badge</item>
+        <item>indicator</item>
+        <item>status</item>
+        <item>watchlist</item>
+    </array>
+    <array name="settings_keywords_celebrate_achievements">
+        <item>badges</item>
+        <item>achievements</item>
+        <item>levels</item>
+        <item>celebration</item>
+    </array>
+    <array name="settings_keywords_clear_cache">
+        <item>cache</item>
+        <item>clear cache</item>
+        <item>storage</item>
+        <item>images</item>
+        <item>free space</item>
+    </array>
+    <array name="settings_keywords_confirm_deletions">
+        <item>confirm</item>
+        <item>delete</item>
+        <item>deletion</item>
+        <item>prompt</item>
+    </array>
+    <array name="settings_keywords_content_types">
+        <item>content types</item>
+        <item>categories</item>
+        <item>media types</item>
+    </array>
+    <array name="settings_keywords_copy_activity">
+        <item>copy</item>
+        <item>mirror</item>
+        <item>also save</item>
+        <item>other services</item>
+        <item>keep in sync</item>
+    </array>
+    <array name="settings_keywords_crash_reporting">
+        <item>crash</item>
+        <item>crashlytics</item>
+        <item>diagnostics</item>
+        <item>reporting</item>
+    </array>
+    <array name="settings_keywords_date_selection">
+        <item>watch date</item>
+        <item>date</item>
+        <item>when watched</item>
+        <item>calendar</item>
+    </array>
+    <array name="settings_keywords_default_tab">
+        <item>startup</item>
+        <item>launch</item>
+        <item>home screen</item>
+        <item>default</item>
+    </array>
+    <array name="settings_keywords_discord">
+        <item>discord</item>
+        <item>community</item>
+        <item>chat</item>
+    </array>
+    <array name="settings_keywords_discover">
+        <item>filter</item>
+        <item>hide</item>
+        <item>discover</item>
+        <item>recommendations</item>
+    </array>
+    <array name="settings_keywords_exclude_hidden">
+        <item>hidden</item>
+        <item>stats</item>
+        <item>statistics</item>
+        <item>exclude</item>
+    </array>
+    <array name="settings_keywords_feedback">
+        <item>feedback</item>
+        <item>contact</item>
+        <item>email</item>
+        <item>support request</item>
+        <item>bug</item>
+    </array>
+    <array name="settings_keywords_force_sync">
+        <item>force sync</item>
+        <item>sync now</item>
+        <item>refresh</item>
+        <item>pending</item>
+    </array>
+    <array name="settings_keywords_gradients">
+        <item>gradients</item>
+        <item>poster fade</item>
+        <item>visual</item>
+        <item>effects</item>
+    </array>
+    <array name="settings_keywords_haptics">
+        <item>haptic</item>
+        <item>haptics</item>
+        <item>vibration</item>
+        <item>vibrate</item>
+        <item>feedback</item>
+        <item>buzz</item>
+    </array>
+    <array name="settings_keywords_hide_caught_up">
+        <item>caught up</item>
+        <item>hide</item>
+        <item>up to date</item>
+        <item>finished</item>
+    </array>
+    <array name="settings_keywords_include_adult">
+        <item>adult</item>
+        <item>nsfw</item>
+        <item>explicit</item>
+        <item>include adult content</item>
+    </array>
+    <array name="settings_keywords_instant_sync">
+        <item>instant sync</item>
+        <item>realtime</item>
+        <item>immediate</item>
+        <item>upload</item>
+    </array>
+    <array name="settings_keywords_kofi">
+        <item>ko-fi</item>
+        <item>kofi</item>
+        <item>donate</item>
+        <item>tip</item>
+    </array>
+    <array name="settings_keywords_language">
+        <item>locale</item>
+        <item>translate</item>
+        <item>translation</item>
+    </array>
+    <array name="settings_keywords_leading_articles">
+        <item>leading articles</item>
+        <item>the</item>
+        <item>a an</item>
+        <item>sorting</item>
+        <item>alphabetical</item>
+    </array>
+    <array name="settings_keywords_legacy_backup">
+        <item>legacy</item>
+        <item>old backup</item>
+        <item>migrate</item>
+        <item>restore</item>
+    </array>
+    <array name="settings_keywords_licenses">
+        <item>licenses</item>
+        <item>open source</item>
+        <item>third party</item>
+        <item>libraries</item>
+        <item>attribution</item>
+    </array>
+    <array name="settings_keywords_liquid_glass">
+        <item>liquid glass</item>
+        <item>glass</item>
+        <item>blur</item>
+        <item>translucent</item>
+        <item>visual</item>
+        <item>effects</item>
+    </array>
+    <array name="settings_keywords_mdblist_quota">
+        <item>quota</item>
+        <item>daily requests</item>
+        <item>rate limit</item>
+        <item>allowance</item>
+        <item>mdblist</item>
+        <item>api limit</item>
+    </array>
+    <array name="settings_keywords_metadata_source">
+        <item>metadata</item>
+        <item>source</item>
+        <item>tmdb</item>
+        <item>artwork</item>
+    </array>
+    <array name="settings_keywords_navigation_style">
+        <item>navigation</item>
+        <item>nav bar</item>
+        <item>bottom bar</item>
+        <item>side rail</item>
+        <item>rail</item>
+        <item>sidebar</item>
+    </array>
+    <array name="settings_keywords_notification_timing">
+        <item>timing</item>
+        <item>when to notify</item>
+        <item>schedule</item>
+        <item>time</item>
+    </array>
+    <array name="settings_keywords_notifications">
+        <item>notifications</item>
+        <item>push</item>
+        <item>alerts</item>
+        <item>reminders</item>
+    </array>
+    <array name="settings_keywords_notify_digital">
+        <item>digital release</item>
+        <item>vod</item>
+        <item>buy</item>
+        <item>rent</item>
+        <item>purchase</item>
+    </array>
+    <array name="settings_keywords_notify_person_skip_self">
+        <item>actors</item>
+        <item>people</item>
+        <item>concert</item>
+        <item>special</item>
+        <item>talk show</item>
+        <item>self</item>
+    </array>
+    <array name="settings_keywords_notify_person_skip_tracked">
+        <item>actors</item>
+        <item>people</item>
+        <item>watchlist</item>
+        <item>library</item>
+        <item>duplicate</item>
+    </array>
+    <array name="settings_keywords_notify_services">
+        <item>streaming</item>
+        <item>my services</item>
+        <item>providers</item>
+        <item>available</item>
+    </array>
+    <array name="settings_keywords_now_playing">
+        <item>now playing</item>
+        <item>check in</item>
+        <item>checkin</item>
+        <item>ongoing</item>
+    </array>
+    <array name="settings_keywords_nuvio">
+        <item>nuvio</item>
+        <item>stream</item>
+        <item>player</item>
+    </array>
+    <array name="settings_keywords_on_hold_notifications">
+        <item>on hold</item>
+        <item>paused</item>
+        <item>held shows</item>
+        <item>new episode</item>
+    </array>
+    <array name="settings_keywords_plex">
+        <item>plex</item>
+        <item>stream</item>
+        <item>server</item>
+    </array>
+    <array name="settings_keywords_quick_rate">
+        <item>rate</item>
+        <item>rating</item>
+        <item>quick rate</item>
+        <item>stars</item>
+    </array>
+    <array name="settings_keywords_rate_us">
+        <item>rate</item>
+        <item>review</item>
+        <item>play store</item>
+        <item>stars</item>
+    </array>
+    <array name="settings_keywords_reddit">
+        <item>reddit</item>
+        <item>subreddit</item>
+        <item>community</item>
+    </array>
+    <array name="settings_keywords_region">
+        <item>country</item>
+        <item>location</item>
+        <item>streaming</item>
+    </array>
+    <array name="settings_keywords_reorder_actions">
+        <item>reorder</item>
+        <item>actions</item>
+        <item>buttons</item>
+        <item>rearrange</item>
+    </array>
+    <array name="settings_keywords_reorder_detail">
+        <item>reorder</item>
+        <item>detail</item>
+        <item>sections</item>
+        <item>cast</item>
+        <item>seasons</item>
+        <item>rearrange</item>
+    </array>
+    <array name="settings_keywords_reorder_profile">
+        <item>reorder</item>
+        <item>profile</item>
+        <item>sections</item>
+        <item>rearrange</item>
+    </array>
+    <array name="settings_keywords_reorder_ratings">
+        <item>reorder</item>
+        <item>ratings</item>
+        <item>imdb</item>
+        <item>rotten tomatoes</item>
+        <item>metacritic</item>
+        <item>letterboxd</item>
+        <item>rearrange</item>
+        <item>hide ratings</item>
+    </array>
+    <array name="settings_keywords_reorder_tabs">
+        <item>reorder</item>
+        <item>tabs</item>
+        <item>progress tabs</item>
+        <item>rearrange</item>
+    </array>
+    <array name="settings_keywords_seasonal_themes">
+        <item>festive</item>
+        <item>seasonal</item>
+        <item>holiday</item>
+        <item>celebration</item>
+        <item>christmas</item>
+        <item>diwali</item>
+        <item>halloween</item>
+        <item>confetti</item>
+    </array>
+    <array name="settings_keywords_specials">
+        <item>specials</item>
+        <item>season 0</item>
+        <item>ova</item>
+        <item>extras</item>
+    </array>
+    <array name="settings_keywords_spoilers">
+        <item>spoiler</item>
+        <item>spoilers</item>
+        <item>hide</item>
+    </array>
+    <array name="settings_keywords_streaming_services">
+        <item>streaming services</item>
+        <item>providers</item>
+        <item>netflix</item>
+        <item>platforms</item>
+    </array>
+    <array name="settings_keywords_stremio">
+        <item>stremio</item>
+        <item>stream</item>
+        <item>player</item>
+    </array>
+    <array name="settings_keywords_support_development">
+        <item>support</item>
+        <item>donate</item>
+        <item>subscribe</item>
+        <item>premium</item>
+        <item>supporter</item>
+    </array>
+    <array name="settings_keywords_sync_backup">
+        <item>backup</item>
+        <item>restore</item>
+        <item>drive</item>
+        <item>google drive</item>
+        <item>export</item>
+        <item>sync</item>
+    </array>
+    <array name="settings_keywords_sync_deletions">
+        <item>sync deletions</item>
+        <item>remove</item>
+        <item>delete remote</item>
+    </array>
+    <array name="settings_keywords_theme">
+        <item>dark</item>
+        <item>light</item>
+        <item>night</item>
+        <item>mode</item>
+        <item>appearance</item>
+    </array>
+    <array name="settings_keywords_time">
+        <item>clock</item>
+        <item>24 hour</item>
+        <item>am pm</item>
+        <item>format</item>
+    </array>
+    <array name="settings_keywords_tips_features">
+        <item>tips</item>
+        <item>features</item>
+        <item>help</item>
+        <item>how to</item>
+        <item>gestures</item>
+        <item>long press</item>
+        <item>guide</item>
+    </array>
+    <array name="settings_keywords_track_progress">
+        <item>progress</item>
+        <item>next episode</item>
+        <item>last watched</item>
+        <item>oldest unwatched</item>
+    </array>
+    <array name="settings_keywords_trailer">
+        <item>trailer</item>
+        <item>player</item>
+        <item>in-app</item>
+        <item>video</item>
+        <item>youtube</item>
+    </array>
+    <array name="settings_keywords_upcoming_episodes">
+        <item>upcoming episodes</item>
+        <item>new episode</item>
+        <item>airing</item>
+        <item>air date</item>
+    </array>
+    <array name="settings_keywords_upcoming_movies">
+        <item>upcoming movies</item>
+        <item>movie release</item>
+        <item>premiere</item>
+        <item>cinema</item>
+    </array>
+    <array name="settings_keywords_watchlist_in_watching">
+        <item>watchlist</item>
+        <item>watching</item>
+        <item>progress</item>
+    </array>
+    <array name="settings_keywords_whats_new">
+        <item>whats new</item>
+        <item>changelog</item>
+        <item>release notes</item>
+        <item>updates</item>
+    </array>
+    <array name="settings_keywords_widget_opacity">
+        <item>widget</item>
+        <item>opacity</item>
+        <item>transparency</item>
+        <item>home screen</item>
+    </array>
+</resources>

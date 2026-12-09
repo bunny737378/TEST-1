@@ -1,0 +1,24 @@
+package defpackage;
+
+import java.util.List;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class c3e extends la3 {
+    public List v;
+    public /* synthetic */ Object w;
+    public final /* synthetic */ z3e x;
+    public int y;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public c3e(z3e z3eVar, la3 la3Var) {
+        super(la3Var);
+        this.x = z3eVar;
+    }
+
+    @Override // defpackage.bd1
+    public final Object x(Object obj) {
+        this.w = obj;
+        this.y |= Integer.MIN_VALUE;
+        return this.x.n(this);
+    }
+}

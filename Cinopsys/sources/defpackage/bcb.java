@@ -1,0 +1,31 @@
+package defpackage;
+
+/* JADX INFO: loaded from: classes3.dex */
+public abstract /* synthetic */ class bcb {
+    public static final /* synthetic */ int[] a;
+
+    static {
+        int[] iArr = new int[wbb.values().length];
+        try {
+            iArr[wbb.YEAR.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            iArr[wbb.MONTH.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            iArr[wbb.WEEK.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            iArr[wbb.DAY.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            iArr[wbb.UNKNOWN.ordinal()] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        a = iArr;
+    }
+}

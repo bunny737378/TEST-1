@@ -1,0 +1,87 @@
+package defpackage;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class ph9 {
+    public final oyc a;
+    public final oyc b;
+    public final oyc c;
+    public final oyc d;
+    public final oyc e;
+    public final oyc f;
+    public final oyc g;
+    public final oyc h;
+    public final oyc i;
+    public final oyc j;
+    public final oyc k;
+    public final oyc l;
+    public final oyc m;
+    public final oyc n;
+    public final oyc o;
+    public final oyc p;
+    public final oyc q;
+    public final oyc r;
+    public final oyc s;
+    public final oyc t;
+    public final oyc u;
+    public final oyc v;
+
+    public ph9(ff9 ff9Var, vd6 vd6Var, ok2 ok2Var, m45 m45Var, aea aeaVar, ob8 ob8Var, jbb jbbVar, mv9 mv9Var, ate ateVar, wu4 wu4Var, yia yiaVar, ca0 ca0Var, da3 da3Var) {
+        ff9Var.getClass();
+        vd6Var.getClass();
+        ok2Var.getClass();
+        m45Var.getClass();
+        aeaVar.getClass();
+        ob8Var.getClass();
+        jbbVar.getClass();
+        mv9Var.getClass();
+        ateVar.getClass();
+        wu4Var.getClass();
+        yiaVar.getClass();
+        ca0Var.getClass();
+        da3Var.getClass();
+        mv9 mv9Var2 = ff9Var.b;
+        ja3 ja3Var = null;
+        bg9 bg9Var = new bg9(leg.a0(new pi3(jn4.D(mv9Var2.a, new String[]{"movies"}, new dv9(mv9Var2, ja3Var, (byte) 2)), (byte) 2)), (byte) 6);
+        vdb vdbVar = vdb.v;
+        vdbVar.getClass();
+        jy1 jy1Var = nqe.a;
+        this.a = rn3.W(bg9Var, da3Var, jy1Var, vdbVar);
+        oyc oycVar = ca0Var.a;
+        this.b = rn3.W(new bg9(leg.a0(di5.b(new ba0(ff9Var.a, (byte) 7), new lp6(null, ff9Var, di5.b(leg.a0(oycVar), new t8h(v8h.a, null))))), (byte) 10), da3Var, jy1Var, vdbVar);
+        sc6 sc6Var = vd6Var.b;
+        wh9 wh9Var = wh9.t;
+        de6 de6Var = de6.t;
+        bg9 bg9Var2 = new bg9(leg.a0(sc6Var.m(de6Var, wh9Var)), (byte) 11);
+        deb debVar = deb.v;
+        this.c = rn3.W(bg9Var2, da3Var, jy1Var, debVar);
+        this.d = rn3.W(leg.a0(new c83(vd6Var.l(de6.v), vd6Var.l(de6Var), new qw0(3, ja3Var, (byte) 9), (byte) 1)), da3Var, jy1Var, debVar);
+        tgd tgdVar = ok2Var.a;
+        byte b = 2;
+        this.e = rn3.W(new bg9(leg.a0(jn4.D(tgdVar, new String[]{"collected_items"}, new dc1(b, ja3Var, ok2Var, wh9Var))), (byte) 12), da3Var, jy1Var, debVar);
+        wh9 wh9Var2 = wh9.u;
+        this.f = rn3.W(new bg9(leg.a0(jn4.D(tgdVar, new String[]{"collected_items"}, new dc1(b, (ja3) null, ok2Var, wh9Var2))), (byte) 13), da3Var, jy1Var, debVar);
+        this.g = rn3.W(new bg9(leg.a0(m45Var.g(wh9Var)), (byte) 14), da3Var, jy1Var, debVar);
+        this.h = rn3.W(new bg9(leg.a0(m45Var.g(wh9Var2)), (byte) 15), da3Var, jy1Var, debVar);
+        this.i = rn3.W(new bg9(leg.a0(aeaVar.k(wh9Var)), (byte) 16), da3Var, jy1Var, debVar);
+        this.j = rn3.W(new bg9(leg.a0(aeaVar.k(wh9Var2)), (byte) 17), da3Var, jy1Var, debVar);
+        this.k = rn3.W(new ba1(leg.a0(ob8Var.f(wh9Var)), (byte) 27), da3Var, jy1Var, debVar);
+        this.l = rn3.W(new ba1(leg.a0(ob8Var.f(wh9Var2)), (byte) 28), da3Var, jy1Var, debVar);
+        this.m = rn3.W(new ba1(leg.a0(ob8Var.f(wh9.v)), (byte) 29), da3Var, jy1Var, debVar);
+        this.n = rn3.W(new bg9(leg.a0(ob8Var.f(wh9.w)), (byte) 0), da3Var, jy1Var, debVar);
+        int i = 2;
+        this.o = rn3.W(new bg9(leg.a0(jn4.D(aeaVar.a, new String[]{"notes"}, new p90(i, null, (byte) 24))), (byte) 1), da3Var, jy1Var, debVar);
+        int i2 = 2;
+        this.p = rn3.W(new bg9(leg.a0(jn4.D(ob8Var.a, new String[]{"local_list_items", "local_lists"}, new p90(i2, null, (byte) 15))), (byte) 2), da3Var, jy1Var, debVar);
+        wh9 wh9Var3 = wh9.z;
+        ja3 ja3Var2 = null;
+        this.q = rn3.W(leg.a0(bv3.n(rn3.W(new bg9(leg.a0(aeaVar.k(wh9Var3)), (byte) 3), da3Var, jy1Var, debVar), rn3.W(new bg9(leg.a0(ob8Var.f(wh9Var3)), (byte) 5), da3Var, jy1Var, debVar), rn3.W(leg.a0(new kb2(yiaVar.b, (byte) 1)), da3Var, jy1Var, debVar), rn3.W(new bg9(leg.a0(m45Var.g(wh9Var3)), (byte) 4), da3Var, jy1Var, debVar), jn4.D(jbbVar.a, new String[]{"people"}, new p90(2, ja3Var2, (byte) 25)), new qf9(null))), da3Var, jy1Var, vdbVar);
+        tgd tgdVar2 = mv9Var.a;
+        int i3 = 2;
+        this.r = rn3.W(new bg9(leg.a0(jn4.D(tgdVar2, new String[]{"movies"}, new p90(i3, ja3Var2, (byte) 21))), (byte) 7), da3Var, jy1Var, vdbVar);
+        tgd tgdVar3 = ateVar.a;
+        this.s = rn3.W(new bg9(leg.a0(jn4.D(tgdVar3, new String[]{"shows"}, new tse(i3, ja3Var2, (byte) 4))), (byte) 8), da3Var, jy1Var, vdbVar);
+        this.t = rn3.W(new bg9(leg.a0(jn4.D(tgdVar2, new String[]{"movies"}, new p90(i3, ja3Var2, (byte) 20))), (byte) 9), da3Var, jy1Var, vdbVar);
+        this.u = rn3.W(new yj(leg.a0(jn4.D(tgdVar3, new String[]{"shows"}, new tse(i3, ja3Var2, (byte) 3))), (byte) 7), da3Var, jy1Var, vdbVar);
+        this.v = rn3.W(new yj(leg.a0(di5.b(oycVar, new wi(ja3Var2, (Object) wu4Var, (byte) 8))), (byte) 8), da3Var, jy1Var, vdbVar);
+    }
+}
